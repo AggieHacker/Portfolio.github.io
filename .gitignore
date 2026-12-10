@@ -1,0 +1,28 @@
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519*
+id_rsa*
+secrets/
+private/
+credentials/
+
+# Development files
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local backups
+backups/
